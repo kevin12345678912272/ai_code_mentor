@@ -1,0 +1,38 @@
+@import url('https://rsms.me/inter/inter.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-primary: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-tertiary: #192131;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-border-primary: #334155;
+  --color-accent-primary: #3b82f6;
+  --color-accent-secondary: #67e8f9;
+  --color-error: #f43f5e;
+  --color-success-bg: rgba(74, 222, 128, 0.1);
+  --color-success-text: #4ade80;
+  --color-success-border: rgba(74, 222, 128, 0.2);
+  --color-warning-bg: rgba(250, 204, 21, 0.1);
+  --color-warning-text: #facc15;
+  --color-warning-border: rgba(250, 204, 21, 0.2);
+  --color-button-hint-bg: rgba(250, 204, 21, 0.1);
+  --color-button-hint-hover-bg: rgba(250, 204, 21, 0.2);
+  --color-button-hint-text: #facc15;
+  --color-button-hint-border: rgba(250, 204, 21, 0.2);
+  --color-button-solution-bg: rgba(59, 130, 246, 0.1);
+  --color-button-solution-hover-bg: rgba(59, 130, 246, 0.2);
+  --color-button-solution-text: #3b82f6;
+  --color-button-solution-border: rgba(59, 130, 246, 0.2);
+}
+body {
+  font-family: 'Inter', sans-serif;
+}
+html { font-family: 'Inter', sans-serif; }
+@supports (font-variation-settings: normal) {
+  html { font-family: 'Inter var', sans-serif; }
+}

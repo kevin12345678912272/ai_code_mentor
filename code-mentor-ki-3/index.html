@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Mentor KI</title>
+
+    <!-- 1. Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- 2. Babel für JSX/TS-Transpilierung im Browser -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- 3. Tailwind-Konfiguration -->
+    <script>
+      tailwind.config = {
+        content: [
+          "./index.html",
+          "./src/**/*.{js,ts,jsx,tsx}",
+        ],
+        theme: {
+          extend: {
+            borderRadius: {
+              'xl': '1rem',
+              '2xl': '1.5rem',
+            },
+            colors: {
+              'bg-primary': 'var(--color-bg-primary)',
+              'bg-secondary': 'var(--color-bg-secondary)',
+              'bg-tertiary': 'var(--color-bg-tertiary)',
+              'text-primary': 'var(--color-text-primary)',
+              'text-secondary': 'var(--color-text-secondary)',
+              'border-primary': 'var(--color-border-primary)',
+              'accent-primary': 'var(--color-accent-primary)',
+              'accent-secondary': 'var(--color-accent-secondary)',
+              'error': 'var(--color-error)',
+              'success-bg': 'var(--color-success-bg)',
+              'success-text': 'var(--color-success-text)',
+              'success-border': 'var(--color-success-border)',
+              'warning-bg': 'var(--color-warning-bg)',
+              'warning-text': 'var(--color-warning-text)',
+              'warning-border': 'var(--color-warning-border)',
+              'button-hint-bg': 'var(--color-button-hint-bg)',
+              'button-hint-hover-bg': 'var(--color-button-hint-hover-bg)',
+              'button-hint-text': 'var(--color-button-hint-text)',
+              'button-hint-border': 'var(--color-button-hint-border)',
+              'button-solution-bg': 'var(--color-button-solution-bg)',
+              'button-solution-hover-bg': 'var(--color-button-solution-hover-bg)',
+              'button-solution-text': 'var(--color-button-solution-text)',
+              'button-solution-border': 'var(--color-button-solution-border)',
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- 4. Globale Stile & CSS-Variablen -->
+    <style type="text/css">
+      @import url('https://rsms.me/inter/inter.css');
+      :root {
+        --color-bg-primary: #0f172a;
+        --color-bg-secondary: #1e293b;
+        --color-bg-tertiary: #192131;
+        --color-text-primary: #f8fafc;
+        --color-text-secondary: #94a3b8;
+        --color-border-primary: #334155;
+        --color-accent-primary: #3b82f6;
+        --color-accent-secondary: #67e8f9;
+        --color-error: #f43f5e;
+        --color-success-bg: rgba(74, 222, 128, 0.1);
+        --color-success-text: #4ade80;
+        --color-success-border: rgba(74, 222, 128, 0.2);
+        --color-warning-bg: rgba(250, 204, 21, 0.1);
+        --color-warning-text: #facc15;
+        --color-warning-border: rgba(250, 204, 21, 0.2);
+        --color-button-hint-bg: rgba(250, 204, 21, 0.1);
+        --color-button-hint-hover-bg: rgba(250, 204, 21, 0.2);
+        --color-button-hint-text: #facc15;
+        --color-button-hint-border: rgba(250, 204, 21, 0.2);
+        --color-button-solution-bg: rgba(59, 130, 246, 0.1);
+        --color-button-solution-hover-bg: rgba(59, 130, 246, 0.2);
+        --color-button-solution-text: #3b82f6;
+        --color-button-solution-border: rgba(59, 130, 246, 0.2);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+    
+    <!-- 5. Importmap für Modulauflösung (React, GenAI) -->
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.1.1",
+    "react-dom/client": "https://esm.sh/react-dom@19.1.1/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.15.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "vite": "https://esm.sh/vite@^7.1.3",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.0.1"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bg-primary text-text-primary">
+    <div id="root"></div>
+
+    <!-- 6. App-Startpunkt -->
+    <script type="text/babel" data-type="module" src="./src/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
